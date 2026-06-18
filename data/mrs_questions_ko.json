@@ -1,0 +1,45 @@
+{
+  "title": "Menopause Rating Scale (MRS) - 한국어판",
+  "description": "최근 4주간 본인이 겪은 증상의 정도를 0(없음) ~ 4(매우 심함)로 평가해 주세요.",
+  "scale_labels": ["0 없음", "1 경미", "2 중등도", "3 심함", "4 매우 심함"],
+  "domains": {
+    "somato": {
+      "name": "신체 증상 (Somato-vegetative)",
+      "color": "#c92a2a",
+      "icon": "🔥",
+      "items": [1, 2, 3, 11]
+    },
+    "psy": {
+      "name": "정서 증상 (Psychological)",
+      "color": "#1864ab",
+      "icon": "🧠",
+      "items": [4, 5, 6, 7]
+    },
+    "uro": {
+      "name": "비뇨생식기 증상 (Urogenital)",
+      "color": "#d39e00",
+      "icon": "💧",
+      "items": [8, 9, 10]
+    }
+  },
+  "questions": [
+    {"id": 1, "domain": "somato", "ko": "안면홍조, 발한, 화끈거림", "desc": "갑작스러운 열감, 식은땀, 얼굴 붉어짐 등"},
+    {"id": 2, "domain": "somato", "ko": "심장 불편감", "desc": "두근거림, 빨라지는 박동, 박동이 건너뛰는 느낌, 가슴이 조이는 느낌"},
+    {"id": 3, "domain": "somato", "ko": "수면 문제", "desc": "잠들기 어려움, 자주 깸, 새벽에 일찍 깸"},
+    {"id": 4, "domain": "psy", "ko": "우울한 기분", "desc": "낙담, 슬픔, 눈물, 의욕 저하, 기분의 기복"},
+    {"id": 5, "domain": "psy", "ko": "초조함·짜증", "desc": "예민함, 긴장감, 공격성"},
+    {"id": 6, "domain": "psy", "ko": "불안", "desc": "내적 불안감, 공황 상태"},
+    {"id": 7, "domain": "psy", "ko": "신체적·정신적 소진", "desc": "전반적인 능력 저하, 기억력·집중력 감소, 잘 잊어버림"},
+    {"id": 8, "domain": "uro", "ko": "성기능 관련 문제", "desc": "성욕 감소, 성생활의 만족도 변화"},
+    {"id": 9, "domain": "uro", "ko": "방광 관련 문제", "desc": "배뇨 곤란, 빈뇨, 절박뇨, 요실금"},
+    {"id": 10, "domain": "uro", "ko": "질 건조감", "desc": "질의 건조함, 성교 시 불편감"},
+    {"id": 11, "domain": "somato", "ko": "관절·근육 불편감", "desc": "관절통, 류마티스성 통증"}
+  ],
+  "severity_cutoffs": [
+    {"min": 0, "max": 4, "label": "none", "label_ko": "증상 없음", "color": "#28a745"},
+    {"min": 5, "max": 8, "label": "mild", "label_ko": "경미", "color": "#ffc107"},
+    {"min": 9, "max": 16, "label": "moderate", "label_ko": "중등도", "color": "#fd7e14"},
+    {"min": 17, "max": 44, "label": "severe", "label_ko": "심함", "color": "#dc3545"}
+  ],
+  "reference": "Heinemann K, et al. Health Qual Life Outcomes. 2004;2:45. PMID: 15345062"
+}
